@@ -6,7 +6,7 @@
 
 # CGE
 
-This repository contains a computational general equilibrium (CGE) model for policy analysis. The model based off of the simplest CGE model presented [Hosoe, Gawana, and Hashimoto (2010)](https://www.amazon.com/Textbook-Computable-General-Equilibrium-Modeling/dp/0230248144) and the source code is written in Python.
+This repository contains a computational general equilibrium (CGE) model for policy analysis. The model is based on the simplest CGE model presented in Hosoe, Gasawa, and Hashimoto (2010)](https://www.amazon.com/Textbook-Computable-General-Equilibrium-Modeling/dp/0230248144) and the source code is written in Python.
 
 This work is very preliminary.  More details will be posted as development continues.
 
